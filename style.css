@@ -1,0 +1,109 @@
+
+        /* === ESTILOS CSS === */
+        :root {
+            --bg-body: #f0f2f5;
+            --bg-card: #ffffff;
+            --text-color: #333333;
+        }
+
+        body {
+            font-family: sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: var(--bg-body);
+            color: var(--text-color);
+            transition: background-color 0.5s ease; /* Transición suave */
+        }
+
+        /* Clase para el fondo de la página en Modo Oscuro */
+        body.dark-theme-body {
+            background-color: #121212;
+            color: #ffffff;
+        }
+
+        .container {
+            display: flex;
+            gap: 50px;
+            align-items: center;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        /* Panel de Controles */
+        .controls {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            color: #333; /* Los controles siempre se ven claros */
+        }
+
+        .controls h3 { margin: 0 0 10px 0; color: #6366f1; }
+
+        input, select, button {
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            font-size: 14px;
+        }
+
+        button {
+            background-color: #6366f1;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        button:hover { background-color: #4f46e5; }
+
+        /* La Tarjeta */
+        .card {
+            width: 300px;
+            background: var(--bg-card);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+            padding-bottom: 25px;
+            transition: transform 0.3s ease, background-color 0.5s ease;
+        }
+
+        .card:hover { transform: translateY(-5px); }
+
+        /* Clase para la Tarjeta en Modo Oscuro */
+        .card.dark-mode-card {
+            background-color: #1e1e1e;
+            color: white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .banner {
+            height: 110px;
+            background-color: #6366f1;
+            transition: 0.4s;
+        }
+
+        .avatar {
+            width: 100px;
+            height: 100px;
+            background: #e0e0e0;
+            border: 6px solid var(--bg-card);
+            border-radius: 50%;
+            margin: -50px auto 15px;
+            transition: border-color 0.5s ease;
+        }
+
+        .card.dark-mode-card .avatar { border-color: #1e1e1e; }
+
+        h2 { margin: 10px 0 5px; font-size: 24px; }
+        p { margin: 0; color: #777; font-size: 16px; }
+        .card.dark-mode-card p { color: #bbb; }
+   
